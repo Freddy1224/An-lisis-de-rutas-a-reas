@@ -42,7 +42,7 @@ namespace Analisisderutasaerea {
 					for (int k = 0; k < numCiudades; k++)
 						resultado[i, j] += m1[i, k] * m2[k, j];
 					if (resultado[i, j] > 0)
-						resultado[i, j] = 1; // Booleano
+						resultado[i, j] = 1; 
 				}
 			return resultado;
 		}

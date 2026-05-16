@@ -1,3 +1,6 @@
-﻿  MyForm.cpp
-  MyForm.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
+﻿  FormBienvenida.cpp
+  FormCreditos.cpp
+  MyForm.cpp
+  Generando código...
+  FormBienvenida.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
   Analisis de rutas aerea.vcxproj -> C:\Users\usuario\source\repos\Freddy1224\Trabajo_Matematica_Discreta\Analisis de rutas aerea\x64\Debug\Analisis de rutas aerea.exe

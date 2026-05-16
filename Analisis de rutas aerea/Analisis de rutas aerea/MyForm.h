@@ -37,6 +37,15 @@ namespace Analisisderutasaerea {
 			grafo = gcnew GrafoAerolinea();
 			InicializarDatos();
 			ActualizarUI();
+			// Formulario mas grande
+			this->ClientSize = System::Drawing::Size(1100, 720);
+
+			// TabControl mas grande y ancho
+			this->tabMatrices->Location = System::Drawing::Point(12, 325);
+			this->tabMatrices->Size = System::Drawing::Size(1070, 370);
+
+			// rtbResultados mas ancho tambien
+			this->rtbResultados->Size = System::Drawing::Size(1070, 200);
 		}
 
 	protected:

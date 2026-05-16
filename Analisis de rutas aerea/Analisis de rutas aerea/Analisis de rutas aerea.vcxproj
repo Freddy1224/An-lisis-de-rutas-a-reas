@@ -120,9 +120,17 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="FormBienvenida.cpp" />
+    <ClCompile Include="FormCreditos.cpp" />
     <ClCompile Include="MyForm.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="FormBienvenida.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FormCreditos.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="GrafoAerolinea.h" />
     <ClInclude Include="MyForm.h">
       <FileType>CppForm</FileType>
