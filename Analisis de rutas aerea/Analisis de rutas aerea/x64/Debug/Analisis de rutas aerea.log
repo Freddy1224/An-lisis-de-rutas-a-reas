@@ -1,5 +1,3 @@
 ﻿  MyForm.cpp
-  .NETFramework,Version=v4.8.AssemblyAttributes.cpp
-  Generating Code...
-  MyForm.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
-  Analisis de rutas aerea.vcxproj -> C:\Users\Arturo\Downloads\Trabajo de matematica discreta\Proyecto-de-Mate-Discreta-Grupo-4\Analisis de rutas aerea\x64\Debug\Analisis de rutas aerea.exe
+  MyForm.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
+  Analisis de rutas aerea.vcxproj -> C:\Users\usuario\source\repos\Freddy1224\Trabajo_Matematica_Discreta\Analisis de rutas aerea\x64\Debug\Analisis de rutas aerea.exe

@@ -1,3 +1,6 @@
 C:\Users\Arturo\Downloads\Trabajo de matematica discreta\Proyecto-de-Mate-Discreta-Grupo-4\Analisis de rutas aerea\Analisis de rutas aerea\x64\Debug\Analisis de rutas aerea.vcxproj.AssemblyReference.cache
 C:\Users\Arturo\Downloads\Trabajo de matematica discreta\Proyecto-de-Mate-Discreta-Grupo-4\Analisis de rutas aerea\Analisis de rutas aerea\x64\Debug\Analisisderutasaerea.MyForm.resources
 C:\Users\Arturo\Downloads\Trabajo de matematica discreta\Proyecto-de-Mate-Discreta-Grupo-4\Analisis de rutas aerea\Analisis de rutas aerea\x64\Debug\Analisis de rutas aerea.vcxproj.GenerateResource.cache
+C:\Users\usuario\source\repos\Freddy1224\Trabajo_Matematica_Discreta\Analisis de rutas aerea\Analisis de rutas aerea\x64\Debug\Analisis de rutas aerea.vcxproj.AssemblyReference.cache
+C:\Users\usuario\source\repos\Freddy1224\Trabajo_Matematica_Discreta\Analisis de rutas aerea\Analisis de rutas aerea\x64\Debug\Analisisderutasaerea.MyForm.resources
+C:\Users\usuario\source\repos\Freddy1224\Trabajo_Matematica_Discreta\Analisis de rutas aerea\Analisis de rutas aerea\x64\Debug\Analisis de rutas aerea.vcxproj.GenerateResource.cache

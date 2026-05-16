@@ -15,11 +15,11 @@ namespace Analisisderutasaerea {
 		GrafoAerolinea() {
 			ciudades = gcnew List<String^>();
 			numCiudades = 0;
-			matriz = gcnew array<int, 2>(50, 50); // Capacidad para 50 ciudades
+			matriz = gcnew array<int, 2>(100, 100); // Capacidad para 50 ciudades
 		}
 
 		void AgregarCiudad(String^ ciudad) {
-			if (!ciudades->Contains(ciudad)) {
+			if (!ciudades->Contains(ciudad) && numCiudades < 100) {
 				ciudades->Add(ciudad);
 				numCiudades++;
 			}
@@ -28,25 +28,24 @@ namespace Analisisderutasaerea {
 		void AgregarRuta(String^ origen, String^ destino) {
 			int i = ciudades->IndexOf(origen);
 			int j = ciudades->IndexOf(destino);
-			if (i >= 0 && j >= 0) {
+			if (i >= 0 && j >= 0 && i < 100 && j < 100) {
 				matriz[i, j] = 1;
-				matriz[j, i] = 1; // Rutas bidireccionales
+				matriz[j, i] = 1;
 			}
 		}
 
 		array<int, 2>^ MultiplicarMatrices(array<int, 2>^ m1, array<int, 2>^ m2) {
 			array<int, 2>^ resultado = gcnew array<int, 2>(numCiudades, numCiudades);
-			for (int i = 0; i < numCiudades; i++) {
+			for (int i = 0; i < numCiudades; i++)
 				for (int j = 0; j < numCiudades; j++) {
 					resultado[i, j] = 0;
-					for (int k = 0; k < numCiudades; k++) {
+					for (int k = 0; k < numCiudades; k++)
 						resultado[i, j] += m1[i, k] * m2[k, j];
-					}
+					if (resultado[i, j] > 0)
+						resultado[i, j] = 1; // Booleano
 				}
-			}
 			return resultado;
 		}
-
 		String^ AnalizarRutas(String^ origen, String^ destino) {
 			int idxOrigen = ciudades->IndexOf(origen);
 			int idxDestino = ciudades->IndexOf(destino);
