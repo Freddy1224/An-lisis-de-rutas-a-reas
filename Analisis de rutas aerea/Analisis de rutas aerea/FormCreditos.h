@@ -34,7 +34,7 @@ namespace Analisisderutasaerea {
             this->panelTop->Dock = DockStyle::Top;
             this->panelTop->Size = System::Drawing::Size(500, 70);
             this->panelTop->Controls->Add(this->lblTitulo);
-
+            
             // lblTitulo
             this->lblTitulo->Text = L"Creditos";
             this->lblTitulo->Font = gcnew System::Drawing::Font(L"Segoe UI", 20, FontStyle::Bold);
